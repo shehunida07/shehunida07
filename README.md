@@ -1,6 +1,6 @@
 <a href="https://shehunida07.github.io/"><img src="assets/header.png" width="100%" alt="I start with what a problem costs people. Nida Shehu, Economics Informatics student, Tirana."></a>
 
-I study **Economics Informatics** in Tirana, Albania. I turn everyday problems into digital products you can open and use, built with AI-assisted development.
+I study **Economics Informatics** in Tirana, Albania. I turn everyday problems into digital products you can open and use.
 
 ### [See my portfolio](https://shehunida07.github.io/)
 
@@ -49,8 +49,8 @@ I study **Economics Informatics** in Tirana, Albania. I turn everyday problems i
 
 ## How I work
 
-These products are built with AI assistance, mainly Claude, and checked by automated browser tests. Every case study lists what the project cannot do yet.
+These products are checked by automated browser tests. Every case study lists what the project cannot do yet.
 
-**Used in these projects:** HTML, CSS, JavaScript, Playwright, Claude
+**Used in these projects:** HTML, CSS, JavaScript, Playwright
 
 **Learning next:** C and C++
